@@ -1,0 +1,503 @@
+[2025-08-30 02:04:25] === Starting Market Data Tests ===
+[2025-08-30 02:04:26] ✅ list_available_keys_sync passed: ['18ayar', 'aave', 'abshodeh', 'ada', 'aed', 'aed_note', 'aed_sell', 'afn', 'algo', 'all', 'amd', 'ang', 'aoa', 'ars', 'atom', 'aud', 'aud_hav', 'aud_wht', 'avax', 'awg', 'axs', 'azn', 'bahar', 'bam', 'bbd', 'bch', 'bdt', 'bgn', 'bhd', 'bif', 'bmd', 'bnb', 'bnd', 'bob', 'brl', 'bsd', 'btc', 'btn', 'bub_18ayar', 'bub_abshodeh', 'bub_bahar', 'bub_gerami', 'bub_nim', 'bub_rob', 'bub_sekkeh', 'bwp', 'byn', 'byr', 'bzd', 'cad', 'cad_hav', 'cdf', 'chf', 'clf', 'clp', 'cnh', 'cny', 'cny_hav', 'cop', 'crc', 'cuc', 'cup', 'cve', 'czk', 'dash', 'dirham_dubai', 'djf', 'dkk', 'doge', 'dolar_harat_sell', 'dop', 'dot', 'dzd', 'egld', 'egp', 'eos', 'ern', 'etb', 'etc', 'eth', 'eur', 'eur_hav', 'eur_pp', 'fil', 'fjd', 'fkp', 'gbp', 'gbp_hav', 'gbp_wht', 'gel', 'gerami', 'ggp', 'ghs', 'gip', 'gmd', 'gnf', 'grt', 'gtq', 'gyd', 'harat_naghdi_buy', 'harat_naghdi_sell', 'hav_cad_cash', 'hav_cad_cheque', 'hav_cad_my', 'hbar', 'hkd', 'hnl', 'hrk', 'htg', 'huf', 'icp', 'idr', 'ils', 'imp', 'inr', 'iqd', 'irr', 'isk', 'jep', 'jmd', 'jod', 'jpy', 'jpy_hav', 'kes', 'kgs', 'khr', 'kmf', 'kpw', 'krw', 'kwd', 'kyd', 'kzt', 'lak', 'lbp', 'link', 'lkr', 'lrd', 'lsl', 'ltc', 'ltl', 'lvl', 'lyd', 'mad', 'matic', 'mdl', 'mex_eur_buy', 'mex_eur_sell', 'mex_usd_buy', 'mex_usd_sell', 'mga', 'mkd', 'mkr', 'mmk', 'mnt', 'mob_aed', 'mob_eur', 'mob_gbp', 'mob_usd', 'mop', 'mro', 'mru', 'mur', 'mvr', 'mwk', 'mxn', 'myr', 'myr_hav', 'mzn', 'nad', 'near', 'ngn', 'nim', 'nio', 'nok', 'npr', 'nzd', 'omr', 'pab', 'pen', 'pgk', 'php', 'pkr', 'pln', 'pyg', 'qar', 'qnt', 'rob', 'ron', 'rsd', 'rub', 'rwf', 'sand', 'sar', 'sbd', 'scr', 'sdg', 'sek', 'sekkeh', 'sgd', 'shib', 'shp', 'sle', 'sll', 'sol', 'sos', 'srd', 'ssp', 'std', 'stn', 'stx', 'svc', 'syp', 'szl', 'thb', 'theta', 'tjs', 'tmt', 'tnd', 'ton', 'top', 'trx', 'try', 'try_hav', 'ttd', 'twd', 'tzs', 'uah', 'ugx', 'uni', 'usd', 'usd_aave', 'usd_ada', 'usd_algo', 'usd_atom', 'usd_avax', 'usd_axs', 'usd_bch', 'usd_bnb', 'usd_btc', 'usd_buy', 'usd_dash', 'usd_doge', 'usd_dot', 'usd_egld', 'usd_eos', 'usd_etc', 'usd_eth', 'usd_farda_buy', 'usd_farda_sell', 'usd_fil', 'usd_grt', 'usd_hbar', 'usd_icp', 'usd_link', 'usd_ltc', 'usd_matic', 'usd_mkr', 'usd_near', 'usd_pp', 'usd_qnt', 'usd_sand', 'usd_sell', 'usd_shakhs', 'usd_sherkat', 'usd_shib', 'usd_sol', 'usd_stx', 'usd_theta', 'usd_ton', 'usd_trx', 'usd_uni', 'usd_usdt', 'usd_vet', 'usd_xau', 'usd_xlm', 'usd_xmr', 'usd_xrp', 'usdt', 'uyu', 'uzs', 'vef', 'ves', 'vet', 'vnd', 'vuv', 'wst', 'xaf', 'xag', 'xau', 'xcd', 'xcg', 'xdr', 'xlm', 'xmr', 'xof', 'xpf', 'xrp', 'yer', 'zar', 'zmk', 'zmw', 'zwl']
+[2025-08-30 02:04:26] ✅ get_all_sync passed: {'harat_naghdi_sell': {'value': '102060', 'change': 0, 'timestamp': 1756484779, 'date': '1404-06-07 20:56:19'}, 'harat_naghdi_buy': {'value': '101660', 'change': 0, 'timestamp': 1756484779, 'date': '1404-06-07 20:56:19'}, 'usd_sell': {'value': '100950', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'usd_buy': {'value': '100550', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'usd_farda_sell': {'value': '100950', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'usd_farda_buy': {'value': '100550', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'abshodeh': {'value': '37400', 'change': 0, 'timestamp': 1756503146, 'date': '1404-06-08 02:02:26'}, '18ayar': {'value': '8633130', 'change': 0, 'timestamp': 1756503146, 'date': '1404-06-08 02:02:26'}, 'hav_cad_my': {'value': '75100', 'change': -60, 'timestamp': 1756503142, 'date': '1404-06-08 02:02:22'}, 'dirham_dubai': {'value': '27950', 'change': 0, 'timestamp': 1756372087, 'date': '1404-06-06 13:38:07'}, 'aed_sell': {'value': '27750', 'change': 0, 'timestamp': 1756484844, 'date': '1404-06-07 20:57:24'}, 'usd_usdt': {'value': '103850', 'change': 300, 'timestamp': 1756498818, 'date': '1404-06-08 00:50:18'}, 'sekkeh': {'value': '93100', 'change': 0, 'timestamp': 1756503146, 'date': '1404-06-08 02:02:26'}, 'bahar': {'value': '84900', 'change': 0, 'timestamp': 1756503146, 'date': '1404-06-08 02:02:26'}, 'nim': {'value': '49500', 'change': 0, 'timestamp': 1756503146, 'date': '1404-06-08 02:02:26'}, 'rob': {'value': '28800', 'change': 0, 'timestamp': 1756503146, 'date': '1404-06-08 02:02:26'}, 'gerami': {'value': '15300', 'change': 0, 'timestamp': 1756503146, 'date': '1404-06-08 02:02:26'}, 'dolar_harat_sell': {'value': '10190', 'change': 0, 'timestamp': 1754904703, 'date': '1404-05-20 14:01:43'}, 'usdt': {'value': '103850', 'change': 300, 'timestamp': 1756498818, 'date': '1404-06-08 00:50:18'}, 'usd_shakhs': {'value': '103440', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_sherkat': {'value': '102470', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'eur_hav': {'value': '120390', 'change': -110, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'gbp_hav': {'value': '137650', 'change': 50, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'aud_hav': {'value': '66650', 'change': -30, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'myr_hav': {'value': '24120', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'cny_hav': {'value': '14580', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'try_hav': {'value': '2530', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'jpy_hav': {'value': '710', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'cad_hav': {'value': '', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'hav_cad_cheque': {'value': '100', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'hav_cad_cash': {'value': '', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_pp': {'value': '100350', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'eur_pp': {'value': '117990', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_btc': {'value': '11264329360', 'change': 53250190, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_eth': {'value': '453539830', 'change': 6377350, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_xrp': {'value': '290890', 'change': -10, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_bch': {'value': '55258950', 'change': -70330, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_ltc': {'value': '11406240', 'change': 85710, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_eos': {'value': '50930', 'change': 990, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_bnb': {'value': '89219030', 'change': 579670, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_dash': {'value': '2355160', 'change': 20910, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'aed_note': {'value': '27760', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'aed': {'value': '27750', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'gbp_wht': {'value': '135590', 'change': 50, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'aud_wht': {'value': '64310', 'change': -30, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_doge': {'value': '22080', 'change': 240, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_sol': {'value': '21149180', 'change': 228690, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_ada': {'value': '85460', 'change': 1100, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_shib': {'value': '1.2645930517711', 'change': 0.018325068119899868, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_avax': {'value': '2443450', 'change': 31610, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_matic': {'value': '25030', 'change': 380, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_dot': {'value': '391630', 'change': 3950, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_xlm': {'value': '37350', 'change': 390, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_ton': {'value': '319190', 'change': 3180, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_trx': {'value': '35090', 'change': 390, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_uni': {'value': '998880', 'change': 15300, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_link': {'value': '2421370', 'change': 8120, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_atom': {'value': '465770', 'change': 2190, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_xmr': {'value': '27140500', 'change': 407950, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_etc': {'value': '2168970', 'change': 33360, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_fil': {'value': '235710', 'change': 3220, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_icp': {'value': '509350', 'change': 8250, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_hbar': {'value': '23560', 'change': 250, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_vet': {'value': '2520', 'change': 30, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_near': {'value': '252690', 'change': 3550, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_qnt': {'value': '10583080', 'change': 77410, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_mkr': {'value': '159940880', 'change': 2428070, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_aave': {'value': '32868380', 'change': 660100, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_grt': {'value': '9130', 'change': 140, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_algo': {'value': '24520', 'change': 280, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_axs': {'value': '234020', 'change': 3500, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_stx': {'value': '64520', 'change': 750, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_egld': {'value': '1498890', 'change': 25770, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_sand': {'value': '28520', 'change': 460, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd_theta': {'value': '81210', 'change': 1360, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'btc': {'value': '11264329360', 'change': 53250190, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'eth': {'value': '453539830', 'change': 6377350, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'xrp': {'value': '290890', 'change': -10, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'bch': {'value': '55258950', 'change': -70330, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'ltc': {'value': '11406240', 'change': 85710, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'eos': {'value': '50930', 'change': 990, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'bnb': {'value': '89219030', 'change': 579670, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'dash': {'value': '2355160', 'change': 20910, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'doge': {'value': '22080', 'change': 240, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'sol': {'value': '21149180', 'change': 228690, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'ada': {'value': '85460', 'change': 1100, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'shib': {'value': '1.2645930517711', 'change': 0.018325068119899868, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'avax': {'value': '2443450', 'change': 31610, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'matic': {'value': '25030', 'change': 380, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'dot': {'value': '391630', 'change': 3950, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'xlm': {'value': '37350', 'change': 390, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'ton': {'value': '319190', 'change': 3180, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'trx': {'value': '35090', 'change': 390, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'uni': {'value': '998880', 'change': 15300, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'link': {'value': '2421370', 'change': 8120, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'atom': {'value': '465770', 'change': 2190, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'xmr': {'value': '27140500', 'change': 407950, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'etc': {'value': '2168970', 'change': 33360, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'fil': {'value': '235710', 'change': 3220, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'icp': {'value': '509350', 'change': 8250, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'hbar': {'value': '23560', 'change': 250, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'vet': {'value': '2520', 'change': 30, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'near': {'value': '252690', 'change': 3550, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'qnt': {'value': '10583080', 'change': 77410, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'mkr': {'value': '159940880', 'change': 2428070, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'aave': {'value': '32868380', 'change': 660100, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'grt': {'value': '9130', 'change': 140, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'algo': {'value': '24520', 'change': 280, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'axs': {'value': '234020', 'change': 3500, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'stx': {'value': '64520', 'change': 750, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'egld': {'value': '1498890', 'change': 25770, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'sand': {'value': '28520', 'change': 460, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'theta': {'value': '81210', 'change': 1360, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}, 'usd': {'value': '100950', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'eur': {'value': '117990', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'gbp': {'value': '136520', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'jpy': {'value': '685', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'aud': {'value': '65980', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'cad': {'value': '73430', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'chf': {'value': '126080', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'ugx': {'value': '28.39', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'cny': {'value': '14110', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'myr': {'value': '23940', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'bgn': {'value': '60230', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'pgk': {'value': '23840', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'irr': {'value': '2.4', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'gmd': {'value': '1410', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'xcd': {'value': '37350', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'htg': {'value': '770', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'top': {'value': '43100', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'vuv': {'value': '840', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'nok': {'value': '10040', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'isk': {'value': '825', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'pkr': {'value': '355.79', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'lbp': {'value': '1.13', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'lyd': {'value': '18590', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'awg': {'value': '56010', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mwk': {'value': '58.18', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'cup': {'value': '3810', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'bwp': {'value': '7510', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'rub': {'value': '1255', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'brl': {'value': '18680', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'azn': {'value': '58930', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'uyu': {'value': '2520', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'stn': {'value': '4805', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'djf': {'value': '565', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mmk': {'value': '48.08', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'qar': {'value': '27600', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'clp': {'value': '104.26', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'sek': {'value': '10670', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'ils': {'value': '30360', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'kgs': {'value': '1155', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'crc': {'value': '199.84', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'fjd': {'value': '44750', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'cdf': {'value': '35.17', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'hnl': {'value': '3855', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'lkr': {'value': '333.64', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'dkk': {'value': '15810', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'xaf': {'value': '179.51', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'tjs': {'value': '10710', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mga': {'value': '22.94', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'lrd': {'value': '505', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'ssp': {'value': '86.02', 'change': 0, 'timestamp': 1698420813, 'date': '1402-08-05 19:03:33'}, 'lsl': {'value': '5710', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'scr': {'value': '6800', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'kwd': {'value': '330340', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'vnd': {'value': '3.83', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'egp': {'value': '2080', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'svc': {'value': '11530', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'ttd': {'value': '14860', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'ghs': {'value': '8810', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mru': {'value': '2525', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'tzs': {'value': '40.31', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mnt': {'value': '28.07', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'nzd': {'value': '59450', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'ron': {'value': '23270', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'pen': {'value': '28410', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'jod': {'value': '142390', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'iqd': {'value': '77.01', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'cve': {'value': '1070', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'lak': {'value': '4.65', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'dop': {'value': '1605', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'sar': {'value': '26900', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'try': {'value': '2460', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'bdt': {'value': '830', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'pyg': {'value': '13.96', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mad': {'value': '11190', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'xpf': {'value': '985', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'aoa': {'value': '110.09', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'yer': {'value': '420.36', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'zar': {'value': '5710', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'idr': {'value': '6.17', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'kzt': {'value': '187.64', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'bob': {'value': '14600', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'bzd': {'value': '50160', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'kmf': {'value': '238.36', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'all': {'value': '1205', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'khr': {'value': '25.17', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'czk': {'value': '4810', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'thb': {'value': '3130', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'php': {'value': '1775', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'tmt': {'value': '28760', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'afn': {'value': '1475', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'jmd': {'value': '635', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'gip': {'value': '135940', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'szl': {'value': '5710', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'npr': {'value': '720', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'krw': {'value': '72.93', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'bhd': {'value': '267770', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'twd': {'value': '3310', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'uah': {'value': '2445', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'etb': {'value': '705', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'srd': {'value': '2620', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'syp': {'value': '7.76', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'ern': {'value': '6730', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'sos': {'value': '176.53', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'wst': {'value': '37720', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mur': {'value': '2190', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'huf': {'value': '297.58', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'ngn': {'value': '65.71', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'rsd': {'value': '1005', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mkd': {'value': '1915', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'sbd': {'value': '12300', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'ang': {'value': '56400', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mop': {'value': '12570', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'bam': {'value': '60210', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'dzd': {'value': '780', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'pln': {'value': '27660', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'hrk': {'value': '15650', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'byn': {'value': '29680', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'ars': {'value': '75.38', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'tnd': {'value': '34490', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'bif': {'value': '33.82', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'zmw': {'value': '4305', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'gtq': {'value': '13160', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'bnd': {'value': '78610', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'sgd': {'value': '78750', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'hkd': {'value': '12950', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'amd': {'value': '263.6', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'ves': {'value': '700', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'bsd': {'value': '100880', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'gnf': {'value': '11.64', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'gel': {'value': '37460', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'omr': {'value': '262550', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'cop': {'value': '25.1', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mxn': {'value': '5410', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mdl': {'value': '6050', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'nio': {'value': '2740', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'gyd': {'value': '482.19', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'rwf': {'value': '69.67', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'sll': {'value': '4.81', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mvr': {'value': '6550', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'inr': {'value': '1155', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'bbd': {'value': '50090', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'xof': {'value': '179.53', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'uzs': {'value': '8.13', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'pab': {'value': '100880', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'nad': {'value': '5710', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'sdg': {'value': '168.11', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mzn': {'value': '1580', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'kes': {'value': '780', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mro': {'value': '140.9', 'change': 0, 'timestamp': 1701880094, 'date': '1402-09-15 19:58:14'}, 'bmd': {'value': '100950', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'btn': {'value': '1150', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'byr': {'value': '5.15', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'clf': {'value': '4089690', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'cuc': {'value': '100950', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'fkp': {'value': '135940', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'ggp': {'value': '135940', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'imp': {'value': '135940', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'jep': {'value': '135940', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'kpw': {'value': '112.17', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'kyd': {'value': '121060', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'ltl': {'value': '34190', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'lvl': {'value': '166890', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'shp': {'value': '128460', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'sle': {'value': '4335', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'std': {'value': '4.88', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'vef': {'value': '0.02', 'change': 0, 'timestamp': 1731429758, 'date': '1403-08-22 20:12:38'}, 'xag': {'value': '3945210', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'xau': {'value': '344539250', 'change': -3258230, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'xdr': {'value': '144000', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'zmk': {'value': '11.22', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'zwl': {'value': '313.51', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'cnh': {'value': '14180', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'xcg': {'value': '55980', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}, 'mex_usd_sell': {'value': '719347', 'change': 0, 'timestamp': 1756503142, 'date': '1404-06-08 02:02:22'}, 'mex_usd_buy': {'value': '712154', 'change': 0, 'timestamp': 1756503142, 'date': '1404-06-08 02:02:22'}, 'mex_eur_sell': {'value': '838435', 'change': 0, 'timestamp': 1756503142, 'date': '1404-06-08 02:02:22'}, 'mex_eur_buy': {'value': '830051', 'change': 0, 'timestamp': 1756503142, 'date': '1404-06-08 02:02:22'}, 'usd_xau': {'value': '3447.95', 'change': 2.7049999999999272, 'timestamp': 1756506746, 'date': '1404-06-08 03:02:26'}, 'bub_sekkeh': {'value': '11157230', 'change': -64260, 'timestamp': 1756506746, 'date': '1404-06-08 03:02:26'}, 'bub_bahar': {'value': '2987230', 'change': -64260, 'timestamp': 1756506746, 'date': '1404-06-08 03:02:26'}, 'bub_nim': {'value': '8518650', 'change': -32130, 'timestamp': 1756506746, 'date': '1404-06-08 03:02:26'}, 'bub_rob': {'value': '8294320', 'change': -16070, 'timestamp': 1756506746, 'date': '1404-06-08 03:02:26'}, 'bub_18ayar': {'value': '240080', 'change': -6590, 'timestamp': 1756506746, 'date': '1404-06-08 03:02:26'}, 'bub_gerami': {'value': '5198340', 'change': -7910, 'timestamp': 1756506746, 'date': '1404-06-08 03:02:26'}, 'bub_abshodeh': {'change_val': 0, 'change_pct': 0, 'date': 1756506746}, 'mob_usd': {'value': '42000', 'change': 0, 'timestamp': 1560948147, 'date': '1398-03-29 17:12:27'}, 'mob_gbp': {'value': '54933', 'change': 0, 'timestamp': 1560948147, 'date': '1398-03-29 17:12:27'}, 'mob_eur': {'value': '48872', 'change': 0, 'timestamp': 1560948147, 'date': '1398-03-29 17:12:27'}, 'mob_aed': {'value': '11437', 'change': 0, 'timestamp': 1560948147, 'date': '1398-03-29 17:12:27'}}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '8633130', 'change': 0, 'timestamp': 1756503146, 'date': '1404-06-08 02:02:26'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '32868380', 'change': 660100, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '37400', 'change': 0, 'timestamp': 1756503146, 'date': '1404-06-08 02:02:26'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '85460', 'change': 1100, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '27750', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '27760', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '27750', 'change': 0, 'timestamp': 1756484844, 'date': '1404-06-07 20:57:24'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1475', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '24520', 'change': 280, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1205', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '263.6', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '56400', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '110.09', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '75.38', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '465770', 'change': 2190, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '65980', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '66650', 'change': -30, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '64310', 'change': -30, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2443450', 'change': 31610, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '56010', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '234020', 'change': 3500, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '58930', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '84900', 'change': 0, 'timestamp': 1756503146, 'date': '1404-06-08 02:02:26'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '60210', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '50090', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '55258950', 'change': -70330, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '830', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '60230', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '267770', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '33.82', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '100950', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '89219030', 'change': 579670, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '78610', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '14600', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '18680', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '100880', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '11264329360', 'change': 53250190, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1150', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '240080', 'change': -6590, 'timestamp': 1756506746, 'date': '1404-06-08 03:02:26'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'change_val': 0, 'change_pct': 0, 'date': 1756506746}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2987230', 'change': -64260, 'timestamp': 1756506746, 'date': '1404-06-08 03:02:26'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '5198340', 'change': -7910, 'timestamp': 1756506746, 'date': '1404-06-08 03:02:26'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '8518650', 'change': -32130, 'timestamp': 1756506746, 'date': '1404-06-08 03:02:26'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '8294320', 'change': -16070, 'timestamp': 1756506746, 'date': '1404-06-08 03:02:26'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '11157230', 'change': -64260, 'timestamp': 1756506746, 'date': '1404-06-08 03:02:26'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '7510', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '29680', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '5.15', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '50160', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '73430', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '35.17', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '126080', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '4089690', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '104.26', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '14180', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '14110', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '14580', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '25.1', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '199.84', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '100950', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '3810', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1070', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '4810', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2355160', 'change': 20910, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '27950', 'change': 0, 'timestamp': 1756372087, 'date': '1404-06-06 13:38:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '565', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '15810', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '22080', 'change': 240, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '10190', 'change': 0, 'timestamp': 1754904703, 'date': '1404-05-20 14:01:43'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1605', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '391630', 'change': 3950, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '780', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1498890', 'change': 25770, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2080', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '50930', 'change': 990, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '6730', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '705', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2168970', 'change': 33360, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '453539830', 'change': 6377350, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '117990', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '120390', 'change': -110, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '117990', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '235710', 'change': 3220, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '44750', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '135940', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '136520', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '137650', 'change': 50, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '135590', 'change': 50, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '37460', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '15300', 'change': 0, 'timestamp': 1756503146, 'date': '1404-06-08 02:02:26'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '135940', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '8810', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '135940', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1410', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '11.64', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '9130', 'change': 140, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '13160', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '482.19', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '101660', 'change': 0, 'timestamp': 1756484779, 'date': '1404-06-07 20:56:19'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '102060', 'change': 0, 'timestamp': 1756484779, 'date': '1404-06-07 20:56:19'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '100', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '75100', 'change': -60, 'timestamp': 1756503142, 'date': '1404-06-08 02:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '23560', 'change': 250, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '12950', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '3855', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '15650', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '770', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '297.58', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '509350', 'change': 8250, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '6.17', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '30360', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '135940', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1155', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '77.01', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2.4', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '825', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '135940', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '635', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '142390', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '685', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '710', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '780', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1155', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '25.17', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '238.36', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '112.17', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '72.93', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '330340', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '121060', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '187.64', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '4.65', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1.13', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2421370', 'change': 8120, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '333.64', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '505', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '5710', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '11406240', 'change': 85710, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '34190', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '166890', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '18590', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '11190', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '25030', 'change': 380, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '6050', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '830051', 'change': 0, 'timestamp': 1756503142, 'date': '1404-06-08 02:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '838435', 'change': 0, 'timestamp': 1756503142, 'date': '1404-06-08 02:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '712154', 'change': 0, 'timestamp': 1756503142, 'date': '1404-06-08 02:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '719347', 'change': 0, 'timestamp': 1756503142, 'date': '1404-06-08 02:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '22.94', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1915', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '159940880', 'change': 2428070, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '48.08', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '28.07', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '11437', 'change': 0, 'timestamp': 1560948147, 'date': '1398-03-29 17:12:27'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '48872', 'change': 0, 'timestamp': 1560948147, 'date': '1398-03-29 17:12:27'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '54933', 'change': 0, 'timestamp': 1560948147, 'date': '1398-03-29 17:12:27'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '42000', 'change': 0, 'timestamp': 1560948147, 'date': '1398-03-29 17:12:27'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '12570', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '140.9', 'change': 0, 'timestamp': 1701880094, 'date': '1402-09-15 19:58:14'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2525', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2190', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '6550', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '58.18', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '5410', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '23940', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '24120', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1580', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '5710', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '252690', 'change': 3550, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '65.71', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '49500', 'change': 0, 'timestamp': 1756503146, 'date': '1404-06-08 02:02:26'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2740', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '10040', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '720', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '59450', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '262550', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '100880', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '28410', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '23840', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1775', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '355.79', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '27660', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '13.96', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '27600', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '10583080', 'change': 77410, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '28800', 'change': 0, 'timestamp': 1756503146, 'date': '1404-06-08 02:02:26'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '23270', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1005', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1255', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '69.67', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '28520', 'change': 460, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '26900', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '12300', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '6800', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '168.11', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '10670', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '93100', 'change': 0, 'timestamp': 1756503146, 'date': '1404-06-08 02:02:26'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '78750', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1.2645930517711', 'change': 0.018325068119899868, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '128460', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '4335', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '4.81', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '21149180', 'change': 228690, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '176.53', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2620', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '86.02', 'change': 0, 'timestamp': 1698420813, 'date': '1402-08-05 19:03:33'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '4.88', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '4805', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '64520', 'change': 750, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '11530', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '7.76', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '5710', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '3130', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '81210', 'change': 1360, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '10710', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '28760', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '34490', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '319190', 'change': 3180, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '43100', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '35090', 'change': 390, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2460', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2530', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '14860', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '3310', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '40.31', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2445', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '28.39', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '998880', 'change': 15300, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '100950', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '32868380', 'change': 660100, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '85460', 'change': 1100, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '24520', 'change': 280, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '465770', 'change': 2190, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2443450', 'change': 31610, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '234020', 'change': 3500, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '55258950', 'change': -70330, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '89219030', 'change': 579670, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '11264329360', 'change': 53250190, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '100550', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2355160', 'change': 20910, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '22080', 'change': 240, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '391630', 'change': 3950, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1498890', 'change': 25770, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '50930', 'change': 990, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2168970', 'change': 33360, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '453539830', 'change': 6377350, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '100550', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '100950', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '235710', 'change': 3220, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '9130', 'change': 140, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '23560', 'change': 250, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '509350', 'change': 8250, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2421370', 'change': 8120, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '11406240', 'change': 85710, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '25030', 'change': 380, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '159940880', 'change': 2428070, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '252690', 'change': 3550, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '100350', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '10583080', 'change': 77410, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '28520', 'change': 460, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '100950', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '103440', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '102470', 'change': 0, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '1.2645930517711', 'change': 0.018325068119899868, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '21149180', 'change': 228690, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '64520', 'change': 750, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '81210', 'change': 1360, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '319190', 'change': 3180, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '35090', 'change': 390, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '998880', 'change': 15300, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '103850', 'change': 300, 'timestamp': 1756498818, 'date': '1404-06-08 00:50:18'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2520', 'change': 30, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '3447.95', 'change': 2.7049999999999272, 'timestamp': 1756506746, 'date': '1404-06-08 03:02:26'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '37350', 'change': 390, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '27140500', 'change': 407950, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '290890', 'change': -10, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '103850', 'change': 300, 'timestamp': 1756498818, 'date': '1404-06-08 00:50:18'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2520', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '8.13', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '0.02', 'change': 0, 'timestamp': 1731429758, 'date': '1403-08-22 20:12:38'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '700', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '2520', 'change': 30, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '3.83', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '840', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '37720', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '179.51', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '3945210', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '344539250', 'change': -3258230, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '37350', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '55980', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '144000', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '37350', 'change': 390, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '27140500', 'change': 407950, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '179.53', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '985', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '290890', 'change': -10, 'timestamp': 1756506742, 'date': '1404-06-08 03:02:22'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '420.36', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '5710', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '11.22', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '4305', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_by_key_sync passed: {'value': '313.51', 'change': 0, 'timestamp': 1756398487, 'date': '1404-06-06 20:58:07'}
+[2025-08-30 02:04:26] ✅ get_usd_irr_sync passed: value='100950' change=0 timestamp=1756398487 date='1404-06-06 20:58:07'
+[2025-08-30 02:04:26] ❌ get_gold_ounce_sync failed with Exception: "کلید اونس طلا یافت نشد. گزینه\u200cهای امتحانی: ['ons', 'ounce', 'gold_ounce']"
+[2025-08-30 02:04:26] Traceback (most recent call last):
+  File "H:\FinanceBot\modules\market_data\test_run.py", line 25, in run_test
+    result = func(*args, **kwargs)
+  File "H:\FinanceBot\modules\market_data\service.py", line 66, in get_gold_ounce_sync
+    raise KeyError(f"کلید اونس طلا یافت نشد. گزینه‌های امتحانی: {GOLD_OUNCE_KEYS}")
+KeyError: "کلید اونس طلا یافت نشد. گزینه\u200cهای امتحانی: ['ons', 'ounce', 'gold_ounce']"
+
+[2025-08-30 02:04:26] ❌ get_silver_ounce_sync failed with Exception: "کلید اونس نقره یافت نشد. گزینه\u200cهای امتحانی: ['silver', 'silver_ounce', 'noghre_ounce', 'ag']"
+[2025-08-30 02:04:26] Traceback (most recent call last):
+  File "H:\FinanceBot\modules\market_data\test_run.py", line 25, in run_test
+    result = func(*args, **kwargs)
+  File "H:\FinanceBot\modules\market_data\service.py", line 73, in get_silver_ounce_sync
+    raise KeyError(f"کلید اونس نقره یافت نشد. گزینه‌های امتحانی: {SILVER_OUNCE_KEYS}")
+KeyError: "کلید اونس نقره یافت نشد. گزینه\u200cهای امتحانی: ['silver', 'silver_ounce', 'noghre_ounce', 'ag']"
+
+[2025-08-30 02:04:26] ❌ get_crypto_sync failed with Exception: 8 validation errors for CryptoRate
+dollar_rate
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_time
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_24h_change
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_24h_vol
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_time
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_24h_change
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_24h_vol
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+[2025-08-30 02:04:26] Traceback (most recent call last):
+  File "H:\FinanceBot\modules\market_data\test_run.py", line 25, in run_test
+    result = func(*args, **kwargs)
+  File "H:\FinanceBot\modules\market_data\service.py", line 81, in get_crypto_sync
+    return CryptoRate(**data[key])
+  File "H:\FinanceBot\.venv\Lib\site-packages\pydantic\main.py", line 253, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 8 validation errors for CryptoRate
+dollar_rate
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_time
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_24h_change
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_24h_vol
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_time
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_24h_change
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_24h_vol
+  Field required [type=missing, input_value={'value': '11264329360', ...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+
+[2025-08-30 02:04:26] ❌ get_crypto_sync failed with Exception: 8 validation errors for CryptoRate
+dollar_rate
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_time
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_24h_change
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_24h_vol
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_time
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_24h_change
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_24h_vol
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+[2025-08-30 02:04:27] Traceback (most recent call last):
+  File "H:\FinanceBot\modules\market_data\test_run.py", line 25, in run_test
+    result = func(*args, **kwargs)
+  File "H:\FinanceBot\modules\market_data\service.py", line 81, in get_crypto_sync
+    return CryptoRate(**data[key])
+  File "H:\FinanceBot\.venv\Lib\site-packages\pydantic\main.py", line 253, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 8 validation errors for CryptoRate
+dollar_rate
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_time
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_24h_change
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_24h_vol
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_time
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_24h_change
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_24h_vol
+  Field required [type=missing, input_value={'value': '453539830', 'c...: '1404-06-08 03:02:22'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+
+[2025-08-30 02:04:27] ❌ get_crypto_sync failed with Exception: 8 validation errors for CryptoRate
+dollar_rate
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_time
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_24h_change
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_24h_vol
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_time
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_24h_change
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_24h_vol
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+[2025-08-30 02:04:27] Traceback (most recent call last):
+  File "H:\FinanceBot\modules\market_data\test_run.py", line 25, in run_test
+    result = func(*args, **kwargs)
+  File "H:\FinanceBot\modules\market_data\service.py", line 81, in get_crypto_sync
+    return CryptoRate(**data[key])
+  File "H:\FinanceBot\.venv\Lib\site-packages\pydantic\main.py", line 253, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 8 validation errors for CryptoRate
+dollar_rate
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_time
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_24h_change
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dollar_rate_24h_vol
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_time
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_24h_change
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+dirham_rate_24h_vol
+  Field required [type=missing, input_value={'value': '103850', 'chan...: '1404-06-08 00:50:18'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+
+[2025-08-30 02:04:27] === Finished Market Data Tests ===
+[2025-09-01 01:17:50] === Starting Market Data Tests ===
+[2025-09-01 01:17:52] ✅ list_available_keys_sync passed: ['18ayar', 'aave', 'abshodeh', 'ada', 'aed', 'aed_note', 'aed_sell', 'afn', 'algo', 'all', 'amd', 'ang', 'aoa', 'ars', 'atom', 'aud', 'aud_hav', 'aud_wht', 'avax', 'awg', 'axs', 'azn', 'bahar', 'bam', 'bbd', 'bch', 'bdt', 'bgn', 'bhd', 'bif', 'bmd', 'bnb', 'bnd', 'bob', 'brl', 'bsd', 'btc', 'btn', 'bub_18ayar', 'bub_abshodeh', 'bub_bahar', 'bub_gerami', 'bub_nim', 'bub_rob', 'bub_sekkeh', 'bwp', 'byn', 'byr', 'bzd', 'cad', 'cad_hav', 'cdf', 'chf', 'clf', 'clp', 'cnh', 'cny', 'cny_hav', 'cop', 'crc', 'cuc', 'cup', 'cve', 'czk', 'dash', 'dirham_dubai', 'djf', 'dkk', 'doge', 'dolar_harat_sell', 'dop', 'dot', 'dzd', 'egld', 'egp', 'eos', 'ern', 'etb', 'etc', 'eth', 'eur', 'eur_hav', 'eur_pp', 'fil', 'fjd', 'fkp', 'gbp', 'gbp_hav', 'gbp_wht', 'gel', 'gerami', 'ggp', 'ghs', 'gip', 'gmd', 'gnf', 'grt', 'gtq', 'gyd', 'harat_naghdi_buy', 'harat_naghdi_sell', 'hav_cad_cash', 'hav_cad_cheque', 'hav_cad_my', 'hbar', 'hkd', 'hnl', 'hrk', 'htg', 'huf', 'icp', 'idr', 'ils', 'imp', 'inr', 'iqd', 'irr', 'isk', 'jep', 'jmd', 'jod', 'jpy', 'jpy_hav', 'kes', 'kgs', 'khr', 'kmf', 'kpw', 'krw', 'kwd', 'kyd', 'kzt', 'lak', 'lbp', 'link', 'lkr', 'lrd', 'lsl', 'ltc', 'ltl', 'lvl', 'lyd', 'mad', 'matic', 'mdl', 'mex_eur_buy', 'mex_eur_sell', 'mex_usd_buy', 'mex_usd_sell', 'mga', 'mkd', 'mkr', 'mmk', 'mnt', 'mob_aed', 'mob_eur', 'mob_gbp', 'mob_usd', 'mop', 'mro', 'mru', 'mur', 'mvr', 'mwk', 'mxn', 'myr', 'myr_hav', 'mzn', 'nad', 'near', 'ngn', 'nim', 'nio', 'nok', 'npr', 'nzd', 'omr', 'pab', 'pen', 'pgk', 'php', 'pkr', 'pln', 'pyg', 'qar', 'qnt', 'rob', 'ron', 'rsd', 'rub', 'rwf', 'sand', 'sar', 'sbd', 'scr', 'sdg', 'sek', 'sekkeh', 'sgd', 'shib', 'shp', 'sle', 'sll', 'sol', 'sos', 'srd', 'ssp', 'std', 'stn', 'stx', 'svc', 'syp', 'szl', 'thb', 'theta', 'tjs', 'tmt', 'tnd', 'ton', 'top', 'trx', 'try', 'try_hav', 'ttd', 'twd', 'tzs', 'uah', 'ugx', 'uni', 'usd', 'usd_aave', 'usd_ada', 'usd_algo', 'usd_atom', 'usd_avax', 'usd_axs', 'usd_bch', 'usd_bnb', 'usd_btc', 'usd_buy', 'usd_dash', 'usd_doge', 'usd_dot', 'usd_egld', 'usd_eos', 'usd_etc', 'usd_eth', 'usd_farda_buy', 'usd_farda_sell', 'usd_fil', 'usd_grt', 'usd_hbar', 'usd_icp', 'usd_link', 'usd_ltc', 'usd_matic', 'usd_mkr', 'usd_near', 'usd_pp', 'usd_qnt', 'usd_sand', 'usd_sell', 'usd_shakhs', 'usd_sherkat', 'usd_shib', 'usd_sol', 'usd_stx', 'usd_theta', 'usd_ton', 'usd_trx', 'usd_uni', 'usd_usdt', 'usd_vet', 'usd_xau', 'usd_xlm', 'usd_xmr', 'usd_xrp', 'usdt', 'uyu', 'uzs', 'vef', 'ves', 'vet', 'vnd', 'vuv', 'wst', 'xaf', 'xag', 'xau', 'xcd', 'xcg', 'xdr', 'xlm', 'xmr', 'xof', 'xpf', 'xrp', 'yer', 'zar', 'zmk', 'zmw', 'zwl']
+[2025-09-01 01:17:52] ❌ list_available_keys_sync failed with Exception: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+[2025-09-01 01:41:51] === Starting Market Data Tests ===
+[2025-09-01 01:41:53] ✅ list_available_keys_sync passed: ['18ayar', 'aave', 'abshodeh', 'ada', 'aed', 'aed_note', 'aed_sell', 'afn', 'algo', 'all', 'amd', 'ang', 'aoa', 'ars', 'atom', 'aud', 'aud_hav', 'aud_wht', 'avax', 'awg', 'axs', 'azn', 'bahar', 'bam', 'bbd', 'bch', 'bdt', 'bgn', 'bhd', 'bif', 'bmd', 'bnb', 'bnd', 'bob', 'brl', 'bsd', 'btc', 'btn', 'bub_18ayar', 'bub_abshodeh', 'bub_bahar', 'bub_gerami', 'bub_nim', 'bub_rob', 'bub_sekkeh', 'bwp', 'byn', 'byr', 'bzd', 'cad', 'cad_hav', 'cdf', 'chf', 'clf', 'clp', 'cnh', 'cny', 'cny_hav', 'cop', 'crc', 'cuc', 'cup', 'cve', 'czk', 'dash', 'dirham_dubai', 'djf', 'dkk', 'doge', 'dolar_harat_sell', 'dop', 'dot', 'dzd', 'egld', 'egp', 'eos', 'ern', 'etb', 'etc', 'eth', 'eur', 'eur_hav', 'eur_pp', 'fil', 'fjd', 'fkp', 'gbp', 'gbp_hav', 'gbp_wht', 'gel', 'gerami', 'ggp', 'ghs', 'gip', 'gmd', 'gnf', 'grt', 'gtq', 'gyd', 'harat_naghdi_buy', 'harat_naghdi_sell', 'hav_cad_cash', 'hav_cad_cheque', 'hav_cad_my', 'hbar', 'hkd', 'hnl', 'hrk', 'htg', 'huf', 'icp', 'idr', 'ils', 'imp', 'inr', 'iqd', 'irr', 'isk', 'jep', 'jmd', 'jod', 'jpy', 'jpy_hav', 'kes', 'kgs', 'khr', 'kmf', 'kpw', 'krw', 'kwd', 'kyd', 'kzt', 'lak', 'lbp', 'link', 'lkr', 'lrd', 'lsl', 'ltc', 'ltl', 'lvl', 'lyd', 'mad', 'matic', 'mdl', 'mex_eur_buy', 'mex_eur_sell', 'mex_usd_buy', 'mex_usd_sell', 'mga', 'mkd', 'mkr', 'mmk', 'mnt', 'mob_aed', 'mob_eur', 'mob_gbp', 'mob_usd', 'mop', 'mro', 'mru', 'mur', 'mvr', 'mwk', 'mxn', 'myr', 'myr_hav', 'mzn', 'nad', 'near', 'ngn', 'nim', 'nio', 'nok', 'npr', 'nzd', 'omr', 'pab', 'pen', 'pgk', 'php', 'pkr', 'pln', 'pyg', 'qar', 'qnt', 'rob', 'ron', 'rsd', 'rub', 'rwf', 'sand', 'sar', 'sbd', 'scr', 'sdg', 'sek', 'sekkeh', 'sgd', 'shib', 'shp', 'sle', 'sll', 'sol', 'sos', 'srd', 'ssp', 'std', 'stn', 'stx', 'svc', 'syp', 'szl', 'thb', 'theta', 'tjs', 'tmt', 'tnd', 'ton', 'top', 'trx', 'try', 'try_hav', 'ttd', 'twd', 'tzs', 'uah', 'ugx', 'uni', 'usd', 'usd_aave', 'usd_ada', 'usd_algo', 'usd_atom', 'usd_avax', 'usd_axs', 'usd_bch', 'usd_bnb', 'usd_btc', 'usd_buy', 'usd_dash', 'usd_doge', 'usd_dot', 'usd_egld', 'usd_eos', 'usd_etc', 'usd_eth', 'usd_farda_buy', 'usd_farda_sell', 'usd_fil', 'usd_grt', 'usd_hbar', 'usd_icp', 'usd_link', 'usd_ltc', 'usd_matic', 'usd_mkr', 'usd_near', 'usd_pp', 'usd_qnt', 'usd_sand', 'usd_sell', 'usd_shakhs', 'usd_sherkat', 'usd_shib', 'usd_sol', 'usd_stx', 'usd_theta', 'usd_ton', 'usd_trx', 'usd_uni', 'usd_usdt', 'usd_vet', 'usd_xau', 'usd_xlm', 'usd_xmr', 'usd_xrp', 'usdt', 'uyu', 'uzs', 'vef', 'ves', 'vet', 'vnd', 'vuv', 'wst', 'xaf', 'xag', 'xau', 'xcd', 'xcg', 'xdr', 'xlm', 'xmr', 'xof', 'xpf', 'xrp', 'yer', 'zar', 'zmk', 'zmw', 'zwl']
+[2025-09-01 01:41:53] ❌ list_available_keys_sync failed with Exception: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>

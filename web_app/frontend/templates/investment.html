@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <title>Investment - FinanceBot</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <h1>داشبورد سرمایه‌گذاری</h1>
+
+  <section>
+    <h2>خلاصه دارایی‌ها</h2>
+    <div>ارزش کل: {{ assets.total_value }}</div>
+    <h3>جزئیات</h3>
+    <table>
+      <thead>
+        <tr><th>دارایی</th><th>مقدار</th><th>قیمت واحد</th><th>ارزش</th><th>درصد تخصیص</th></tr>
+      </thead>
+      <tbody>
+        {% for name, info in assets.values.items() %}
+        <tr>
+          <td>{{ name }}</td>
+          <td>{{ info.amount }}</td>
+          <td>{{ info.unit_price if info.unit_price else "-" }}</td>
+          <td>{{ info.value }}</td>
+          <td>{{ assets.allocation[name] }}%</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>نمودار (داده خام)</h2>
+    <pre style="background:#f5f5f5; padding:1rem; border-radius:6px;">
+{{ chart | tojson(indent=2) }}
+    </pre>
+  </section>
+
+  <p><a href="/">بازگشت به داشبورد تراکنش‌ها</a></p>
+</body>
+</html>

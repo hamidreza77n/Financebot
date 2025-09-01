@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>داشبورد FinanceBot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>داشبورد FinanceBot</h1>
+    <div class="summary">
+        <h2>خلاصه مالی</h2>
+        <p>درآمد امروز: {{ summary['today_income'] }}</p>
+        <p>هزینه امروز: {{ summary['today_expense'] }}</p>
+        <p>درآمد ماه: {{ summary['month_income'] }}</p>
+        <p>هزینه ماه: {{ summary['month_expense'] }}</p>
+    </div>
+    <div class="transactions">
+        <h2>تراکنش‌ها</h2>
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>نوع</th>
+                <th>مبلغ</th>
+                <th>دسته</th>
+                <th>توضیح</th>
+                <th>رسید</th>
+                <th>تاریخ</th>
+            </tr>
+            {% for t in transactions %}
+            <tr>
+                <td>{{ t['id'] }}</td>
+                <td>{{ t['type'] }}</td>
+                <td>{{ t['amount'] }}</td>
+                <td>{{ t['category'] }}</td>
+                <td>{{ t['description'] }}</td>
+                <td>
+                    {% if t['receipt_path'] %}
+                    <a href="{{ t['receipt_path'] }}">نمایش</a>
+                    {% else %}
+                    -
+                    {% endif %}
+                </td>
+                <td>{{ t['created_at'] }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+</body>
+</html>
